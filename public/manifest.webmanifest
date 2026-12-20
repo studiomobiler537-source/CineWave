@@ -1,17 +1,17 @@
 {
-  "id": "/",
+  "id": "/CineWave/",
   "name": "CineWave",
   "short_name": "CineWave",
   "description": "Seu universo de filmes, séries e animes.",
   "lang": "pt-BR",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
   "background_color": "#090909",
   "theme_color": "#090909",
   "icons": [
-    { "src": "/icons/cinewave.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "icons/cinewave.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }
