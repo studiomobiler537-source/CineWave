@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#090909"/>
+  <path d="M104 154h304v204H104z" fill="#151515" stroke="#e50914" stroke-width="18" rx="24"/>
+  <path d="M206 199v114l104-57z" fill="#f5f5f5"/>
+  <path d="M104 154l58 72m48-72 58 72m48-72 58 72m34-72 0 0" fill="none" stroke="#e50914" stroke-width="15" stroke-linecap="round"/>
+  <path d="M104 358l58-72m48 72 58-72m48 72 58-72m34 72 0 0" fill="none" stroke="#e50914" stroke-width="15" stroke-linecap="round"/>
+  <path d="M113 405h286" stroke="#e50914" stroke-width="14" stroke-linecap="round"/>
+  <text x="256" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="900" fill="#f5f5f5">CINEWAVE</text>
+</svg>
